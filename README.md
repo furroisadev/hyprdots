@@ -1,7 +1,7 @@
 #Importent things to note
 
 ##pacakges needed
-- `hyprland'
+- `hyprland`
 - `wofi`
 - `waybar`
 - `hyprpaper`
@@ -9,7 +9,7 @@
   - `pywal`
   - `pywalfox`
 - `dolpin`
-
+- `kitty (foot can work too)`
 ## configurations
  in `/etc/default/grub`
 ```GRUB_CMDLINE_LINUX_DEFAULT="quiet radeon.si_support=0 amdgpu.si_support=1"```
