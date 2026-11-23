@@ -117,3 +117,6 @@ export PATH="$PATH:/home/furro/.local/bin"
 
 export PATH=$PATH:/home/furro/.spicetify
 . "$HOME/.cargo/env"
+
+# opencode
+export PATH=/home/furro/.opencode/bin:$PATH
