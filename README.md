@@ -1,4 +1,11 @@
 #Importent things to note
+###Keybinds - playerctl
+`ALT+f10 = pause/play`
+`ALT+f9 = back`
+`ALT+f11 = next`
+
+###keybinds - flameshot
+`PRINT = screenshot`
 
 ##pacakges needed
 - `hyprland`
